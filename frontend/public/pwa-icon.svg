@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f766e" />
+  <rect x="44" y="44" width="424" height="424" rx="88" fill="#115e59" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="8" />
+  <path d="M256 116c-33.1 0-60 26.9-60 60v84c0 33.1 26.9 60 60 60s60-26.9 60-60v-84c0-33.1-26.9-60-60-60z" fill="#ffffff" />
+  <path d="M164 248c0-11 9-20 20-20s20 9 20 20v12c0 28.7 23.3 52 52 52s52-23.3 52-52v-12c0-11 9-20 20-20s20 9 20 20v12c0 45.8-33.5 83.8-77.3 90.8V384h41.3c11 0 20 9 20 20s-9 20-20 20h-112c-11 0-20-9-20-20s9-20 20-20h41.3v-33.2C197.5 343.8 164 305.8 164 260v-12z" fill="#99f6e4" />
+  <text x="256" y="466" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="44" fill="#ffffff" letter-spacing="2">KHATABOL</text>
+</svg>
